@@ -63,6 +63,7 @@ from jaxonnxruntime.onnx_ops import greater
 from jaxonnxruntime.onnx_ops import greaterorequal
 from jaxonnxruntime.onnx_ops import identity
 from jaxonnxruntime.onnx_ops import if_op
+from jaxonnxruntime.onnx_ops import layernormalization
 from jaxonnxruntime.onnx_ops import leakyrelu
 from jaxonnxruntime.onnx_ops import less
 from jaxonnxruntime.onnx_ops import lessorequal

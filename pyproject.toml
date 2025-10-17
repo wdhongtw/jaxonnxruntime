@@ -16,6 +16,10 @@ dependencies = [
     "absl-py",
     "jaxtyping",
     "chex",
+    "libtpu",
+    "torchvision",
+    "onnx",
+    "onnxscript",
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
